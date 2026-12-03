@@ -9,4 +9,5 @@ pgmpy
 hmmlearn
 ucimlrepo
 xlrd
+torch
 ipykernel
